@@ -4,7 +4,7 @@ This page created in order to explain how to use the application.
 
 Application seems like a regular calculator, where you have a list of polynomials at the left margin, and a console displaying actions/results at the bottom.
 
-![Main Window](https://drive.google.com/file/d/1NSaoBqYJi4Mv_30w4P1CHnvuNj9UAUW_/view?usp=sharing)
+![Main Window](https://github.com/haimadrian/OOP-CPP-Polynomials/blob/master/Wiki/main.png)
 
 Application supports up to 1500 edit commands for undo / redo.
 
@@ -20,9 +20,9 @@ Shortcuts:
 * Ctrl+V: Paste text from clipboard to the input edit
 
 Graph Images:
-![x^2](https://drive.google.com/file/d/16En_HJEIveA2hUiwp8GsI1HfSKJUxSTC/view?usp=sharing)
-![x^3](https://drive.google.com/file/d/16W9_Ud983pAEguweMOds5ea96oJDasBh/view?usp=sharing)
-![X^-3](https://drive.google.com/file/d/1SuK2OOh5IwW7ns0v9q9AFWrrx6c_FHv7/view?usp=sharing)
+![x^2](https://github.com/haimadrian/OOP-CPP-Polynomials/blob/master/Wiki/pow(x%2C2).png)
+![x^3](https://github.com/haimadrian/OOP-CPP-Polynomials/blob/master/Wiki/pow(x%2C3).png)
+![X^-3](https://github.com/haimadrian/OOP-CPP-Polynomials/blob/master/Wiki/pow(x%2C-3).png)
 
 Actions:
 You can choose to perform arithmetic actions using the Edit toolbar. This will pop-up a window asking to input the row number of two polynomials that involve in the arithmetic actions, from the polynomials list.
