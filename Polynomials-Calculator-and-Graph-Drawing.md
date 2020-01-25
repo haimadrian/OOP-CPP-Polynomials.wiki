@@ -26,7 +26,7 @@ Graph Images:
 Actions:
 You can choose to perform arithmetic actions using the Edit toolbar. This will pop-up a window asking to input the row number of two polynomials that involve in the arithmetic actions, from the polynomials list.
 
-You can also perform regular calculations using the input edit. e.g.: 2*3 or 2+2+2+x
-Please note that parentheses are not supported, so if you enter x^2+x^3*2, the result will be 2x^2+2x^3
+You can also perform regular calculations using the input edit. e.g.: `2*3` or `2+2+2+x`
+Please note that parentheses are not supported, so if you enter `x^2+x^3*2`, the result will be `2x^2+2x^3`
 
-Long division is not supported. That means you cannot divide a polynomial by another, unless it has one x only. e.g. x^5/x^3 is supported, but x^5 / x+1 is not supported.
+Long division is not supported. That means you cannot divide a polynomial by another, unless it has one x only. e.g. `x^5/x^3` is supported, but `x^5 / x+1` is not supported.
