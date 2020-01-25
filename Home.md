@@ -2,13 +2,18 @@ Welcome to the OOP-CPP-Polynomials wiki!
 
 This page created in order to explain how to use the application.
 
+### Main Window
+
 Application seems like a regular calculator, where you have a list of polynomials at the left margin, and a console displaying actions/results at the bottom.
 
 ![Main Window](https://github.com/haimadrian/OOP-CPP-Polynomials/blob/master/Wiki/main.png)
 
+### Commands
+
 Application supports up to 1500 edit commands for undo / redo.
 
-Shortcuts:
+**Shortcuts**
+
 * Ctrl+S: Save As
 * Ctrl+O: Open a saved file
 * Ctrl+Z: Undo last edit command
@@ -19,12 +24,12 @@ Shortcuts:
 * Ctrl+C: Copy text from input edit / console to the clipboard
 * Ctrl+V: Paste text from clipboard to the input edit
 
-Graph Images:
+### Graph Images
 ![x^2](https://github.com/haimadrian/OOP-CPP-Polynomials/blob/master/Wiki/pow(x%2C2).png)
 ![x^3](https://github.com/haimadrian/OOP-CPP-Polynomials/blob/master/Wiki/pow(x%2C3).png)
 ![X^-3](https://github.com/haimadrian/OOP-CPP-Polynomials/blob/master/Wiki/pow(x%2C-3).png)
 
-Actions:
+### Arithmetic Actions
 You can choose to perform arithmetic actions using the Edit toolbar. This will pop-up a window asking to input the row number of two polynomials that involve in the arithmetic actions, from the polynomials list.
 
 You can also perform regular calculations using the input edit. e.g.: `2*3` or `2+2+2+x`
