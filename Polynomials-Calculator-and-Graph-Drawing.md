@@ -2,7 +2,7 @@ Welcome to the OOP-CPP-Polynomials wiki!
 
 This page created in order to explain how to use the application.
 
-You can download the application from here: **[Polynomials.exe](https://github.com/haimadrian/OOP-CPP-Polynomials/blob/master/Wiki/Polynomials.exe)**.
+You can download the application from here: **[Polynomials.exe](https://github.com/haimadrian/OOP-CPP-Polynomials/blob/master/Wiki/Polynomials.exe)**. (_Right click and then "Save link as..."_)
 
 ### Main Window
 
